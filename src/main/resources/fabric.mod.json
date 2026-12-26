@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "super_inventory",
+  "version": "${version}",
+  "name": "Super Inventory",
+  "description": "Adds 300 extra slots to the player inventory, with search and sorting",
+  "authors": ["MX1D"],
+  "contact": {
+    "homepage": "https://mx1d.net"
+  },
+  "license": "MIT",
+  "icon": "assets/super_inventory/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      {
+        "adapter": "kotlin",
+        "value": "net.mx1d.superinventory.SuperInventory"
+      }
+    ],
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "net.mx1d.superinventory.client.SuperInventoryClient"
+      }
+    ]
+  },
+  "mixins": [
+    "super_inventory.mixins.json",
+    {
+      "config": "super_inventory.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "accessWidener": "super_inventory.classtweaker",
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "fabric-language-kotlin": ">=1.14.4+kotlin.2.5.0"
+  }
+}

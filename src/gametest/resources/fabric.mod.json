@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "super_inventory_test",
+  "version": "1.0.0",
+  "name": "Super Inventory tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "net.mx1d.superinventory.test.ExtendedInventoryTest",
+      "net.mx1d.superinventory.test.LargeInventoryMenuTest"
+    ],
+    "fabric-client-gametest": [
+      "net.mx1d.superinventory.test.LargeInventoryScreenTest"
+    ]
+  }
+}
